@@ -3,7 +3,13 @@
 
 #include "simulatedreader_dialog.hpp"
 
+#include "commontypes.hpp"
+#include "simulatedreader.hpp"
+#include "universalreader.hpp"
+
 #include <QCoreApplication>
+#include <QString>
+#include <memory>
 #include <variant>
 
 std::shared_ptr<UniversalReaderConfig> SimulatedReaderDialogConfig::to_reader_config() const

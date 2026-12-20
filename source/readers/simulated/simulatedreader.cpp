@@ -3,7 +3,15 @@
 
 #include "simulatedreader.hpp"
 
+#include "commontypes.hpp"
+#include "udata_time.hpp"
+#include "universalreader.hpp"
+
 #include <cmath>
+#include <memory>
+#include <numbers>
+#include <stdexcept>
+#include <variant>
 
 std::unique_ptr<UniversalReader>
 SimulatedReaderConfig::create_reader(ReaderId id,
@@ -70,7 +78,7 @@ void SimulatedReader::process()
                                   for (UData::Time t = prev_sample_timestamp + m_sample_interval;
                                        t < current_timestamp; t += m_sample_interval) {
                                       const double x = UData::to_double(t - this->m_setup_timestamp)
-                                              * 2 * M_PI * sin_conf.frequency;
+                                              * 2 * std::numbers::pi * sin_conf.frequency;
                                       store_data(variable_id,
                                                  UData::Point(t, sin(x) * sin_conf.amplitude));
                                       prev_sample_timestamp = t;

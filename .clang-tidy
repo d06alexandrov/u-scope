@@ -1,3 +1,10 @@
 ---
-Checks: '-*,cppcoreguidelines-*,modernize-*,-modernize-use-trailing-return-type'
+Checks: >
+  -*,
+  cppcoreguidelines-*,
+  modernize-*,
+  -modernize-use-trailing-return-type,
+  misc-include-cleaner
+CheckOptions:
+  misc-include-cleaner.IgnoreHeaders: 'qtmetamacros\.h;qobjectdefs\.h;qtypes\.h'
 ...

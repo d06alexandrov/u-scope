@@ -3,9 +3,21 @@
 
 #include "simulatedreader_dialog_model.hpp"
 
+#include "commontypes.hpp"
 #include "id_allocator.hpp"
+#include "simulatedreader.hpp"
 #include "simulatedreader_dialog.hpp"
 #include "universalreader_dialog.hpp"
+
+#include <QAbstractListModel>
+#include <QByteArray>
+#include <QHash>
+#include <QModelIndex>
+#include <QObject>
+#include <QVariant>
+#include <QtContainerFwd>
+#include <memory>
+#include <variant>
 
 SimulatedReaderDialogModel::SimulatedReaderDialogModel(QObject *parent)
     : QAbstractListModel{ parent }

@@ -3,18 +3,31 @@
 
 #include "dataprocessor.hpp"
 
+#include "commontypes.hpp"
+#include "udata_time.hpp"
 #include "universalreader.hpp"
+#include "universalreader_dialog.hpp"
 
 #include <QDebug>
+#include <QList>
+#include <QMetaType>
 #include <QMutexLocker>
+#include <QObject>
 #include <QThread>
 #include <QVariant>
+#include <Qt>
+#include <QtLogging>
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <functional>
 #include <iterator>
+#include <memory>
+#include <optional>
 #include <ranges>
-#include <vector>
+#include <tuple>
+#include <utility>
+#include <variant>
 
 DataProcessor::DataProcessor(QObject *parent)
     : QObject{ parent }
@@ -411,10 +424,13 @@ DataProcessor::prepare_graph_data(int points_limit, std::optional<UData::Time> s
         auto voffset_it = m_channel_voffset.find(channel_id);
         qreal voffset = (voffset_it != m_channel_voffset.end()) ? voffset_it->second : 0.0;
 
+        // std::ranges algorithms come from <algorithm>, clang-tidy does not detect it.
+        // NOLINTBEGIN(misc-include-cleaner)
         auto left_it =
                 std::ranges::lower_bound(channel_data, start_time_actual, std::less<>{ }, get_time);
         auto right_it = std::ranges::upper_bound(left_it, channel_data.end(), end_time_actual,
                                                  std::less<>{ }, get_time);
+        // NOLINTEND(misc-include-cleaner)
 
         const size_t points_to_return =
                 std::min(static_cast<int>(std::distance(left_it, right_it)), points_limit)

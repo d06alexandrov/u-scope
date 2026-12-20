@@ -4,12 +4,31 @@
 #include "appcontroller.hpp"
 
 #include "appcontroller_singleton.hpp"
+#include "channelbar_model.hpp"
+#include "commontypes.hpp"
+#include "dataprocessor.hpp"
+#include "mainchart_controller.hpp"
+#include "overviewchart_controller.hpp"
+#include "sourcelist_controller.hpp"
+#include "timebase_model.hpp"
+#include "universalreader_dialog.hpp"
+#include "verticalscale_model.hpp"
 
+#include <QColor>
 #include <QCoreApplication>
 #include <QFile>
+#include <QIODevice>
 #include <QMessageBox>
+#include <QMetaType>
+#include <QObject>
 #include <QQmlContext>
+#include <QString>
+#include <QStringLiteral>
 #include <QThread>
+#include <QtConfig>
+#include <QtContainerFwd>
+#include <QtLogging>
+#include <memory>
 
 AppController::AppController()
     : QObject(nullptr)

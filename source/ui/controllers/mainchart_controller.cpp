@@ -3,6 +3,22 @@
 
 #include "mainchart_controller.hpp"
 
+#include "commontypes.hpp"
+#include "dataprocessor.hpp"
+#include "udata_time.hpp"
+
+#include <QList>
+#include <QObject>
+#include <QValueAxis>
+#include <QXYSeries>
+#include <Qt>
+#include <QtContainerFwd>
+#include <algorithm>
+#include <cmath>
+#include <set>
+#include <utility>
+#include <variant>
+
 MainChartController::MainChartController(QObject *parent)
     : QObject{ parent }
 {

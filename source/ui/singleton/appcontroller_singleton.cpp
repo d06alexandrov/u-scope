@@ -3,6 +3,11 @@
 
 #include "appcontroller_singleton.hpp"
 
+#include "appcontroller.hpp"
+
+#include <QJSEngine>
+#include <QQmlEngine>
+
 void AppControllerForeign::set_controller_instance(AppController *instance)
 {
     m_instance = instance;

@@ -3,10 +3,17 @@
 
 #include "serialreader_dialog_model.hpp"
 
-#include "id_allocator.hpp"
+#include "commontypes.hpp"
+#include "packetfields_dialog_model.hpp"
+#include "serialreader.hpp"
 #include "serialreader_dialog.hpp"
 
+#include <QByteArray>
+#include <QObject>
 #include <QSerialPortInfo>
+#include <QtContainerFwd>
+#include <memory>
+#include <optional>
 
 SerialReaderDialogModel::SerialReaderDialogModel(QObject *parent)
     : QObject{ parent }

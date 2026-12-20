@@ -3,12 +3,14 @@
 
 #pragma once
 
-#include "commontypes.hpp"
+#include "udata_time.hpp"
 
 #include <QBindable>
 #include <QObject>
 #include <QProperty>
+#include <QString>
 #include <QtQmlIntegration/qqmlintegration.h>
+#include <chrono>
 
 /**
  * @brief The model class for the horizontal timebase.

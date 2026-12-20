@@ -5,7 +5,9 @@
 
 #include "appcontroller.hpp"
 
+#include <QJSEngine>
 #include <QQmlEngine>
+#include <QtQmlIntegration/qqmlintegration.h>
 
 /**
  * @brief Foreign class to expose the AppController singleton to QML.

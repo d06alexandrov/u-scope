@@ -2,9 +2,10 @@
 // SPDX-License-Identifier: GPL-3.0-only
 
 #pragma once
+
 #include <QObject>
 #include <QSerialPort>
-#include <QtQmlIntegration>
+#include <QtQmlIntegration/qqmlintegration.h>
 
 namespace SerialPort {
 

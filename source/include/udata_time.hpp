@@ -5,8 +5,9 @@
 
 #include <QMetaType>
 #include <chrono>
-#include <compare>
+#include <compare> // NOLINT(misc-include-cleaner): defaulted operator<=>
 #include <cstdint>
+#include <ratio>
 
 namespace UData {
 

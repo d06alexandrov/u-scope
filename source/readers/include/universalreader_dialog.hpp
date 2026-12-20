@@ -8,6 +8,7 @@
 
 #include <QMap>
 #include <QSet>
+#include <QString>
 #include <memory>
 
 /**

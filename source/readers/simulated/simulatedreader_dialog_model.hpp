@@ -7,8 +7,14 @@
 #include "simulatedreader.hpp"
 
 #include <QAbstractListModel>
+#include <QByteArray>
+#include <QHash>
+#include <QObject>
 #include <QSet>
+#include <QVariant>
 #include <QVariantMap>
+#include <Qt>
+#include <QtContainerFwd>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <memory>
 

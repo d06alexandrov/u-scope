@@ -4,6 +4,7 @@
 #pragma once
 
 #include "commontypes.hpp"
+#include "udata_time.hpp"
 #include "universalreader.hpp"
 #include "universalreader_dialog.hpp"
 
@@ -17,10 +18,16 @@
 #include <QString>
 #include <QThread>
 #include <QTimer>
+#include <chrono>
+#include <cstddef>
+#include <cstdint>
 #include <deque>
 #include <map>
+#include <memory>
 #include <optional>
+#include <tuple>
 #include <unordered_map>
+#include <utility>
 
 /**
  * @brief Class to store data of one particular graph.

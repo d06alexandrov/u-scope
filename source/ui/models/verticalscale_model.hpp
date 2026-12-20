@@ -6,7 +6,10 @@
 #include "commontypes.hpp"
 
 #include <QObject>
+#include <QString>
 #include <QtQmlIntegration/qqmlintegration.h>
+#include <cstddef>
+#include <cstdint>
 #include <vector>
 
 /**

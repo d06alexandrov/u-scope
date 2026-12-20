@@ -6,7 +6,9 @@
 #include "packetfields_dialog_model.hpp"
 
 #include <QObject>
+#include <QString>
 #include <QStringList>
+#include <QtContainerFwd>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <memory>
 

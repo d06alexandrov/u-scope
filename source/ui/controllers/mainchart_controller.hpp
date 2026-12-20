@@ -3,15 +3,22 @@
 
 #pragma once
 
+#include "commontypes.hpp"
 #include "dataprocessor.hpp"
+#include "udata_time.hpp"
 
 #include <QList>
 #include <QObject>
 #include <QPointer>
+#include <QTimer>
 #include <QValueAxis>
 #include <QXYSeries>
-#include <QtQmlIntegration>
+#include <QtContainerFwd>
+#include <QtQmlIntegration/qqmlintegration.h>
+#include <chrono>
+#include <set>
 #include <unordered_map>
+#include <vector>
 
 /**
  * @brief The class responsible for controlling the main chart in the application.

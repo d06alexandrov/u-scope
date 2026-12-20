@@ -3,8 +3,8 @@
 
 #pragma once
 
-#include "commontypes.hpp"
 #include "dataprocessor.hpp"
+#include "udata_time.hpp"
 
 #include <QBindable>
 #include <QList>
@@ -13,6 +13,7 @@
 #include <QValueAxis>
 #include <QXYSeries>
 #include <QtQmlIntegration/qqmlintegration.h>
+#include <tuple>
 #include <vector>
 
 /**

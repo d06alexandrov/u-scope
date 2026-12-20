@@ -5,9 +5,14 @@
 
 #include "commontypes.hpp"
 
+#include <QMap>
 #include <QObject>
 #include <QStandardItemModel>
+#include <QString>
+#include <Qt>
+#include <QtContainerFwd>
 #include <QtQmlIntegration/qqmlintegration.h>
+#include <memory>
 
 struct UniversalReaderDialogConfig;
 

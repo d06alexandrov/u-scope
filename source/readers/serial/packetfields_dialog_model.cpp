@@ -3,7 +3,18 @@
 
 #include "packetfields_dialog_model.hpp"
 
+#include "commontypes.hpp"
 #include "id_allocator.hpp"
+#include "serialreader.hpp"
+
+#include <QAbstractListModel>
+#include <QByteArray>
+#include <QHash>
+#include <QModelIndex>
+#include <QObject>
+#include <QString>
+#include <QVariant>
+#include <QtContainerFwd>
 
 PacketFieldsModel::PacketFieldsModel(QObject *parent)
     : QAbstractListModel{ parent }

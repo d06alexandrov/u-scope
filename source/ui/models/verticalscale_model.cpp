@@ -3,9 +3,15 @@
 
 #include "verticalscale_model.hpp"
 
+#include "commontypes.hpp"
 #include "input_conversion.hpp"
 
+#include <QObject>
+#include <QString>
+#include <cstddef>
+#include <cstdint>
 #include <ratio>
+#include <vector>
 
 VerticalScaleModel::VerticalScaleModel(size_t channelCount, QObject *parent)
     : QObject{ parent }

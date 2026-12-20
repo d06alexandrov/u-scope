@@ -3,6 +3,19 @@
 
 #include "overviewchart_controller.hpp"
 
+#include "commontypes.hpp"
+#include "dataprocessor.hpp"
+#include "udata_time.hpp"
+
+#include <QBindable>
+#include <QList>
+#include <QValueAxis>
+#include <QXYSeries>
+#include <algorithm>
+#include <cmath>
+#include <limits>
+#include <tuple>
+
 OverviewChartController::OverviewChartController(QObject *parent)
     : QObject{ parent }
 {

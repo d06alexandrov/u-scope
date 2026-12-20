@@ -3,7 +3,11 @@
 
 #include "serialreader_dialog.hpp"
 
+#include "serialreader.hpp"
+#include "universalreader.hpp"
+
 #include <QSerialPortInfo>
+#include <memory>
 
 std::shared_ptr<UniversalReaderConfig> SerialReaderDialogConfig::to_reader_config() const
 {

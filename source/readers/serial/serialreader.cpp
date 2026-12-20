@@ -3,7 +3,20 @@
 
 #include "serialreader.hpp"
 
+#include "commontypes.hpp"
 #include "serialframeparser.hpp"
+#include "udata_time.hpp"
+#include "universalreader.hpp"
+
+#include <QByteArray>
+#include <QIODevice>
+#include <QSerialPort>
+#include <chrono>
+#include <cmath>
+#include <cstddef>
+#include <memory>
+#include <stdexcept>
+#include <utility>
 
 namespace {
 

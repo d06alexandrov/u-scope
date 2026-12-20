@@ -3,6 +3,19 @@
 
 #include "channelbar_model.hpp"
 
+#include "commontypes.hpp"
+
+#include <QAbstractListModel>
+#include <QByteArray>
+#include <QColor>
+#include <QHash>
+#include <QModelIndex>
+#include <QObject>
+#include <QString>
+#include <QVariant>
+#include <optional>
+#include <vector>
+
 ChannelBarModel::ChannelBarModel(const std::vector<QColor> channel_colors, QObject *parent)
     : QAbstractListModel(parent)
 {

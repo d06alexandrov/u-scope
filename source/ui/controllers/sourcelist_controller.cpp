@@ -3,12 +3,21 @@
 
 #include "sourcelist_controller.hpp"
 
+#include "commontypes.hpp"
 #include "id_allocator.hpp"
 #include "reader_registry.hpp"
 #include "universalreader_dialog.hpp"
 
+#include <QByteArray>
+#include <QHash>
 #include <QMessageBox>
+#include <QObject>
+#include <QStandardItem>
+#include <QStandardItemModel>
+#include <QString>
+#include <QtContainerFwd>
 #include <algorithm>
+#include <memory>
 
 SourceListController::SourceListController(QObject *parent)
     : QObject{ parent }

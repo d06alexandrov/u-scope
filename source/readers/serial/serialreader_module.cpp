@@ -4,6 +4,12 @@
 #include "reader_registry.hpp"
 #include "serialreader_dialog_model.hpp"
 
+#include <QObject>
+#include <QString>
+#include <QUrl>
+#include <QtTranslation>
+#include <memory>
+
 namespace {
 
 struct SerialReaderModule

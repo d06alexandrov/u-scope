@@ -4,6 +4,11 @@
 #include "timebase_model.hpp"
 
 #include "input_conversion.hpp"
+#include "udata_time.hpp"
+
+#include <QObject>
+#include <QString>
+#include <QVariant>
 
 TimebaseModel::TimebaseModel(QObject *parent)
     : QObject{ parent }

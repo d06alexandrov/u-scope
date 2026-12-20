@@ -3,7 +3,16 @@
 
 #include "universalreader.hpp"
 
+#include "commontypes.hpp"
+
 #include <QDebug>
+#include <QObject>
+#include <QtLogging>
+#include <cstddef>
+#include <exception>
+#include <memory>
+#include <utility>
+#include <vector>
 
 UniversalReader::UniversalReader(ReaderId id, std::shared_ptr<UniversalReaderConfig> config)
     : QObject{ nullptr }

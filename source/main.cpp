@@ -8,7 +8,9 @@
 #include <QCoreApplication>
 #include <QLocale>
 #include <QQmlApplicationEngine>
+#include <QString>
 #include <QTranslator>
+#include <QtContainerFwd>
 
 int main(int argc, char *argv[])
 {

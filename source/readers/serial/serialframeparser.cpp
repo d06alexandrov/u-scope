@@ -3,8 +3,18 @@
 
 #include "serialframeparser.hpp"
 
+#include "commontypes.hpp"
+#include "serialreader.hpp"
+#include "udata_time.hpp"
+
+#include <QByteArray>
+#include <QHash>
+#include <chrono>
 #include <climits>
+#include <cstddef>
 #include <cstdint>
+#include <memory>
+#include <stdexcept>
 #include <utility>
 
 std::unique_ptr<SerialFrameParser>

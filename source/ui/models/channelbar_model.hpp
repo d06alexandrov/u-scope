@@ -6,7 +6,12 @@
 #include "commontypes.hpp"
 
 #include <QAbstractListModel>
+#include <QByteArray>
 #include <QColor>
+#include <QHash>
+#include <QObject>
+#include <QString>
+#include <Qt>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <optional>
 #include <vector>

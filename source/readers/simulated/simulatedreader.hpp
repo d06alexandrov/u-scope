@@ -3,10 +3,16 @@
 
 #pragma once
 
+#include "commontypes.hpp"
+#include "udata_time.hpp"
 #include "universalreader.hpp"
 
 #include <QHash>
+#include <QMetaType>
 #include <QObject>
+#include <cstdint>
+#include <memory>
+#include <variant>
 
 /**
  * @brief Configuration for the @ref SimulatedReader.

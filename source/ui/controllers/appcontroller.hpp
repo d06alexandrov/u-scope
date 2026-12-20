@@ -4,6 +4,7 @@
 #pragma once
 
 #include "channelbar_model.hpp"
+#include "commontypes.hpp"
 #include "dataprocessor.hpp"
 #include "mainchart_controller.hpp"
 #include "overviewchart_controller.hpp"
@@ -11,10 +12,16 @@
 #include "timebase_model.hpp"
 #include "verticalscale_model.hpp"
 
+#include <QColor>
+#include <QObject>
 #include <QPropertyChangeHandler>
 #include <QQmlApplicationEngine>
 #include <QQmlEngine>
+#include <QThread>
+#include <QtContainerFwd>
+#include <cstddef>
 #include <memory>
+#include <vector>
 
 /**
  * @brief Class that implements main controller

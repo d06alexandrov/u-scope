@@ -7,7 +7,7 @@
 
 #include <QMetaType>
 #include <QPair>
-#include <chrono>
+#include <QtContainerFwd>
 #include <cstdint>
 #include <variant>
 

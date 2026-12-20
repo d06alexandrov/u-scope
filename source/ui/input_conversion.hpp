@@ -6,10 +6,11 @@
 #include <QObject>
 #include <QString>
 #include <QStringView>
-#include <algorithm>
+#include <algorithm> // NOLINT(misc-include-cleaner): std::ranges::lower_bound
 #include <array>
 #include <cmath>
-#include <ranges>
+#include <cstdint>
+#include <iterator>
 #include <ratio>
 
 namespace InputConversion {
@@ -52,6 +53,8 @@ inline int div_uval_to_qdial_value(int64_t division_u)
         qdial_val += base_steps.size();
     }
 
+    // std::ranges algorithms come from <algorithm>, clang-tidy does not detect it.
+    // NOLINTNEXTLINE(misc-include-cleaner)
     if (auto it = std::ranges::lower_bound(base_steps, division_u); it != base_steps.end()) {
         qdial_val += static_cast<int>(std::distance(base_steps.begin(), it));
     } else {

@@ -3,12 +3,17 @@
 
 #pragma once
 
+#include "commontypes.hpp"
 #include "universalreader.hpp"
 
+#include <QHash>
 #include <QObject>
 #include <QSerialPort>
+#include <QString>
 #include <chrono>
+#include <cstdint>
 #include <memory>
+#include <optional>
 
 class SerialFrameParser;
 

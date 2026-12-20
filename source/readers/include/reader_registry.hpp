@@ -4,12 +4,14 @@
 #pragma once
 
 #include <QCoreApplication>
+#include <QObject>
 #include <QString>
 #include <QUrl>
+#include <algorithm> // NOLINT(misc-include-cleaner): std::ranges::upper_bound
 #include <concepts>
 #include <functional>
 #include <memory>
-#include <ranges>
+#include <utility>
 #include <vector>
 
 struct UniversalReaderDialogConfig;
@@ -74,6 +76,8 @@ public:
      */
     void register_module(ReaderModuleConfig config)
     {
+        // std::ranges algorithms come from <algorithm>, clang-tidy does not detect it.
+        // NOLINTNEXTLINE(misc-include-cleaner)
         auto it = std::ranges::upper_bound(m_modules, config.id, std::ranges::less{ },
                                            &ReaderModuleConfig::id);
         m_modules.insert(it, std::move(config));

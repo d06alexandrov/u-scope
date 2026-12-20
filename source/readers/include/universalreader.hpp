@@ -11,8 +11,11 @@
 #include <QObject>
 #include <QSet>
 #include <QTimer>
+#include <chrono>
+#include <cstddef>
 #include <memory>
 #include <stack>
+#include <vector>
 
 class UniversalReader;
 

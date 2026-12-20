@@ -3,11 +3,14 @@
 
 #pragma once
 
+#include "commontypes.hpp"
 #include "serialreader.hpp"
 #include "udata_time.hpp"
 
 #include <QByteArray>
+#include <QHash>
 #include <chrono>
+#include <cstddef>
 #include <functional>
 #include <memory>
 

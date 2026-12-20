@@ -3,11 +3,14 @@
 
 #pragma once
 
+#include "commontypes.hpp"
 #include "simulatedreader.hpp"
+#include "universalreader.hpp"
 #include "universalreader_dialog.hpp"
 
 #include <QHash>
 #include <QString>
+#include <memory>
 
 /**
  * @brief Configuration for the @ref SimulatedReader.

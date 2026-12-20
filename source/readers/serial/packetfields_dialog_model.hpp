@@ -7,9 +7,15 @@
 #include "serialreader.hpp"
 
 #include <QAbstractListModel>
+#include <QByteArray>
+#include <QHash>
+#include <QObject>
 #include <QSet>
+#include <QString>
+#include <QVariant>
+#include <Qt>
+#include <QtContainerFwd>
 #include <QtQmlIntegration/qqmlintegration.h>
-#include <vector>
 
 /**
  * @brief QML-facing model for the list of fields in a fixed-layout packet.

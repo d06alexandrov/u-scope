@@ -3,10 +3,17 @@
 
 #pragma once
 
+#include "commontypes.hpp"
 #include "serialreader.hpp"
+#include "universalreader.hpp"
 #include "universalreader_dialog.hpp"
 
+#include <QHash>
+#include <QSerialPort>
 #include <QString>
+#include <cstdint>
+#include <memory>
+#include <optional>
 
 /**
  * @brief Configuration for the @ref SerialReader.
